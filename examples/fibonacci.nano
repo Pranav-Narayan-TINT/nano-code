@@ -1,0 +1,23 @@
+# Iterative and recursive Fibonacci sequence in NanoCode
+fn fib_recursive(n)
+    if n <= 1
+        give n
+    end
+    give fib_recursive(n - 1) + fib_recursive(n - 2)
+end
+
+fn fib_list(count)
+    let seq = []
+    let a = 0
+    let b = 1
+    repeat count
+        seq.push(a)
+        let next = a + b
+        a = b
+        b = next
+    end
+    give seq
+end
+
+print f"First 10 Fibonacci numbers: {fib_list(10)}"
+print f"fib_recursive(10) = {fib_recursive(10)}"

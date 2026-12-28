@@ -1,0 +1,10 @@
+# Reusable NanoCode module
+fn square(x)
+    give x * x
+end
+
+fn cube(x)
+    give x * x * x
+end
+
+let GOLDEN_RATIO = 1.6180339887

@@ -1,0 +1,12 @@
+# Lists, maps, higher-order functions, and pipelines
+let scores = [72, 95, 88, 61, 99, 84]
+let high_scores = scores.filter(fn(s) give s >= 85 end)
+let curved = scores.map(fn(s) give min(100, s + 3) end)
+
+print f"Scores: {scores}"
+print f"High scores (>= 85): {high_scores}"
+print f"Curved scores: {curved}"
+print f"Average: {round(sum(scores) / len(scores), 2)}"
+
+let student = {name: "Maya", scores: scores, active: true}
+print f"Student: {student.name}, top score: {max(student.scores)}"
