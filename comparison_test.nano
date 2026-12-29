@@ -1,0 +1,13 @@
+let x = 10
+
+if x > 5
+    print("Greater works")
+end
+
+if x == 10
+    print("Equality works")
+end
+
+if x < 5
+    print("This should not print")
+end
