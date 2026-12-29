@@ -1,0 +1,38 @@
+# A small stateful todo manager built with closures, lists, and maps
+fn create_todo_app()
+    let items = []
+
+    fn add(title)
+        items.push({title: title, done: false})
+    end
+
+    fn complete(index)
+        if index >= 0 and index < len(items)
+            items[index].done = true
+        end
+    end
+
+    fn render()
+        let lines = []
+        repeat len(items) as i
+            let item = items[i]
+            let mark = "x"
+            if not item.done
+                mark = " "
+            end
+            lines.push(f"[{mark}] {i + 1}. {item.title}")
+        end
+        give lines.join("\n")
+    end
+
+    give {add: add, complete: complete, render: render, items: items}
+end
+
+let app = create_todo_app()
+app.add("Design NanoCode syntax")
+app.add("Build lexer, parser, and runtime")
+app.add("Write tests and docs")
+app.complete(0)
+app.complete(1)
+
+print app.render()

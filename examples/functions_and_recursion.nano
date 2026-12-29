@@ -1,0 +1,24 @@
+# Functions, default arguments, recursion, and closures
+fn factorial(n)
+    if n <= 1
+        give 1
+    end
+    give n * factorial(n - 1)
+end
+
+fn greet(name, punctuation = "!")
+    give f"Hello, {name}{punctuation}"
+end
+
+fn make_adder(offset)
+    give fn(x)
+        give x + offset
+    end
+end
+
+print greet("World")
+print greet("NanoCode", " — welcome aboard!")
+print f"6! = {factorial(6)}"
+
+let add_ten = make_adder(10)
+print f"add_ten(32) = {add_ten(32)}"

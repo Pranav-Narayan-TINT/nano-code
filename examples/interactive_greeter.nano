@@ -1,0 +1,11 @@
+# Interactive input using `ask`
+let name = ask "What is your name? "
+let age_text = ask "How old are you? "
+let age = int(age_text)
+
+print f"Nice to meet you, {name}!"
+if age >= 18
+    print "You are an adult."
+else
+    print f"You will turn 18 in {18 - age} year(s)."
+end

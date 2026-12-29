@@ -1,0 +1,22 @@
+# Loops: repeat, repeat ... as, repeat ... in, loop, stop, and skip
+let total = 0
+repeat 5 as i
+    total += i + 1
+end
+print f"Sum of 1..5 = {total}"
+
+let evens = []
+repeat n in 0..10
+    if n % 2 != 0
+        skip
+    end
+    evens.push(n)
+end
+print f"Even numbers: {evens}"
+
+let countdown = 3
+loop countdown > 0
+    print f"T-minus {countdown}"
+    countdown -= 1
+end
+print "Liftoff!"

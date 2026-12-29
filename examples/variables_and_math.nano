@@ -1,0 +1,16 @@
+# Variables, arithmetic, f-strings, and operators
+let width = 12
+let height = 8
+let area = width * height
+let perimeter = 2 * (width + height)
+
+print f"Rectangle: {width} x {height}"
+print f"Area: {area}"
+print f"Perimeter: {perimeter}"
+
+let counter = 0
+counter += 5
+counter *= 2
+counter -= 3
+print f"Final counter: {counter}"
+print f"Power check: 2 ** 10 = {2 ** 10}"

@@ -1,0 +1,9 @@
+# Safe Python interoperability using allowlisted stdlib modules
+use py.math as math
+use py.statistics as stats
+
+let values = [10, 20, 30, 40, 50]
+print f"sqrt(144) = {math.sqrt(144)}"
+print f"pi ≈ {round(math.pi, 4)}"
+print f"mean = {stats.mean(values)}"
+print f"median = {stats.median(values)}"

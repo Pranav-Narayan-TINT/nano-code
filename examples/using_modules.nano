@@ -1,0 +1,6 @@
+# Importing another .nano file as a module
+use "modules/math_helpers.nano" as helpers
+
+print f"square(7) = {helpers.square(7)}"
+print f"cube(4) = {helpers.cube(4)}"
+print f"golden ratio ≈ {round(helpers.GOLDEN_RATIO, 4)}"
